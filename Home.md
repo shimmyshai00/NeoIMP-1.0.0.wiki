@@ -2,7 +2,7 @@ Welcome to the NeoIMP wiki!
 
 # What is NeoIMP?
 
-NeoIMP (Neo Image Manipulation Program) is meant to be a starting-off point to build a hopefully easier-to-maintain, for the programmer, _and_ easier to use, for the user, Photoshop analogue and alternative to the GNU Image Manipulation Program (GIMP).
+NeoIMP (Neo Image Manipulation Program) is meant to be a starting-off point to build a hopefully easier-to-maintain, for the programmer, _and_ easier to use, for the user, Photoshop analogue and alternative to the GNU Image Manipulation Program (GIMP). It was inspired by its author's frustration with that program and its codebase, and with the lament that even now, GNU/Linux lacks an open-code 2D image editing analogue that is on the level of what Blender is for 3D.
 
 In particular, for the programmer it aims to be more friendly at attracting new developers: instead of writing it in C with GObject, which is a bit of a clunky setup to use, it is written in C++, and moreover uses more modern architectural principles in organizing its code such as the MVC pattern and multi-tier architecture.
 
